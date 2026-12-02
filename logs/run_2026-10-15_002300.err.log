@@ -1,0 +1,9 @@
+2026-10-15 00:23:03,822 INFO water_pos: Serving frontend from E:\Projects\water_pos\frontend\dist
+INFO:     Started server process [11764]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8090 (Press CTRL+C to quit)
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11764]

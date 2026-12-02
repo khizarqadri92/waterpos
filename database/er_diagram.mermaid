@@ -1,0 +1,140 @@
+erDiagram
+    BRANCH ||--o{ STOCK_LOCATION : has
+    BRANCH ||--o{ USER_BRANCH : grants
+    APP_USER ||--o{ USER_BRANCH : works_in
+    APP_USER |o--o| STOCK_LOCATION : "rider vehicle"
+    PRICE_LIST ||--o{ PRICE_LIST_ITEM : contains
+    PRICE_LIST |o--o{ BRANCH : "default for"
+    PRICE_LIST |o--o{ CUSTOMER : "special for"
+    PRODUCT_CATEGORY ||--o{ PRODUCT : groups
+    PRODUCT ||--o{ PRICE_LIST_ITEM : priced
+    PRODUCT |o--o{ PRODUCT : "water uses container"
+    PRODUCT ||--o{ PRODUCT_MATERIAL : "refill BOM"
+    BRANCH ||--o{ ROUTE : has
+    ROUTE |o--o{ CUSTOMER : serves
+    BRANCH ||--o{ CUSTOMER : "home branch"
+    CUSTOMER ||--o{ CUSTOMER_ADDRESS : has
+    CUSTOMER ||--|| CUSTOMER_ACCOUNT : "money balance"
+    CUSTOMER ||--o{ CUSTOMER_LEDGER : "money history"
+    CUSTOMER ||--o{ CUSTOMER_BOTTLE_BALANCE : "bottles held"
+    CUSTOMER ||--o{ CUSTOMER_BOTTLE_MOVEMENT : "bottle history"
+    STOCK_LOCATION ||--o{ STOCK_BALANCE : holds
+    STOCK_LOCATION ||--o{ STOCK_MOVEMENT : "stock history"
+    PRODUCT ||--o{ STOCK_BALANCE : "in stock"
+    BRANCH ||--o{ REFILL_BATCH : produces
+    STOCK_LOCATION ||--o{ STOCK_TRANSFER : "from / to"
+    STOCK_TRANSFER ||--o{ STOCK_TRANSFER_LINE : lines
+    BRANCH ||--o{ SALE : sells
+    CUSTOMER |o--o{ SALE : buys
+    APP_USER ||--o{ SALE : cashier
+    SALE ||--|{ SALE_LINE : lines
+    PRODUCT ||--o{ SALE_LINE : sold
+    SALE |o--o{ PAYMENT : "paid by"
+    CUSTOMER |o--o{ PAYMENT : pays
+    CUSTOMER ||--o{ BOTTLE_RETURN : returns
+    CUSTOMER ||--o{ DELIVERY_ORDER : orders
+    DELIVERY_ORDER ||--|{ DELIVERY_ORDER_LINE : lines
+    DELIVERY_ORDER |o--o| SALE : "becomes"
+    APP_USER |o--o{ DELIVERY_ORDER : rider
+    CUSTOMER ||--o{ RECURRING_ORDER : schedule
+
+    BRANCH {
+        int branch_id PK
+        text code UK
+        text name
+        int default_price_list_id FK
+    }
+    APP_USER {
+        int user_id PK
+        text username UK
+        text password_hash
+        user_role role
+    }
+    STOCK_LOCATION {
+        int location_id PK
+        int branch_id FK
+        location_type location_type
+        int rider_user_id FK
+    }
+    PRODUCT {
+        int product_id PK
+        text sku UK
+        product_kind kind
+        int container_product_id FK
+        numeric base_price
+        numeric default_deposit
+    }
+    PRICE_LIST_ITEM {
+        int price_list_id PK
+        int product_id PK
+        numeric unit_price
+        numeric deposit_amount
+    }
+    CUSTOMER {
+        bigint customer_id PK
+        text code UK
+        text phone
+        customer_type customer_type
+        numeric credit_limit
+    }
+    CUSTOMER_ACCOUNT {
+        bigint customer_id PK
+        numeric balance
+    }
+    CUSTOMER_LEDGER {
+        bigint entry_id PK
+        ledger_entry_type entry_type
+        numeric debit
+        numeric credit
+    }
+    CUSTOMER_BOTTLE_BALANCE {
+        bigint customer_id PK
+        int container_product_id PK
+        int qty_held
+        numeric deposit_held
+    }
+    CUSTOMER_BOTTLE_MOVEMENT {
+        bigint movement_id PK
+        int qty_change
+        numeric deposit_change
+    }
+    STOCK_BALANCE {
+        int location_id PK
+        int product_id PK
+        stock_state stock_state PK
+        int qty
+    }
+    STOCK_MOVEMENT {
+        bigint movement_id PK
+        stock_state stock_state
+        int qty_change
+        movement_type movement_type
+    }
+    SALE {
+        bigint sale_id PK
+        text invoice_no UK
+        uuid idempotency_key UK
+        numeric grand_total
+        numeric paid_amount
+        doc_status status
+    }
+    SALE_LINE {
+        bigint sale_line_id PK
+        int qty
+        int empties_returned
+        int bottles_issued
+        bottle_issue_mode issue_mode
+        numeric deposit_amount
+    }
+    PAYMENT {
+        bigint payment_id PK
+        numeric amount
+        payment_method method
+        doc_status status
+    }
+    DELIVERY_ORDER {
+        bigint order_id PK
+        text order_no UK
+        date requested_date
+        delivery_status status
+    }

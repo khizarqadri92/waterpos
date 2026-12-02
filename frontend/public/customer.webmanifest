@@ -1,0 +1,17 @@
+{
+  "id": "/customer.html",
+  "name": "My Water: order and account",
+  "short_name": "My Water",
+  "description": "Order water from your shop, follow your delivery and see your account",
+  "start_url": "/customer.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#062F3A",
+  "theme_color": "#062F3A",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

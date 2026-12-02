@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/apps/my_water/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/apps/my_water/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/apps/my_water/build" />
+      <excludeFolder url="file://$MODULE_DIR$/packages/water_core/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/packages/water_core/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/packages/water_core/build" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

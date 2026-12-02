@@ -1,0 +1,20 @@
+body { background: var(--ground); }
+.ga { max-width: 760px; margin: 0 auto; padding: max(24px, env(safe-area-inset-top)) 16px 40px; display: grid; gap: 16px; font-family: var(--font); }
+.ga-head { display: flex; align-items: center; gap: 14px; }
+.ga-head img { width: 56px; height: 56px; border-radius: 14px; object-fit: contain; background: #FFFFFF; }
+.ga-head h1 { margin: 0; font-size: 26px; }
+.ga-head p { margin: 2px 0 0; color: var(--ink-soft); }
+.ga-card { padding: 18px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); display: grid; gap: 14px; }
+.ga-card__top { display: flex; gap: 14px; align-items: center; }
+.ga-card__top img { width: 64px; height: 64px; border-radius: 16px; }
+.ga-card__top h2 { margin: 0; font-size: 21px; }
+.ga-card__top p { margin: 2px 0 0; color: var(--ink-2); }
+.ga-card__body { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; justify-content: space-between; }
+.ga-card__dl { display: grid; gap: 8px; flex: 1 1 260px; }
+.ga-big { min-height: 54px; font-size: 18px; display: flex; align-items: center; justify-content: center; text-decoration: none; }
+.ga-card__qr { display: grid; justify-items: center; gap: 4px; }
+.ga-qr { width: 150px; height: 150px; border-radius: 10px; border: 1px solid var(--line); }
+.ga-steps h2 { margin: 0; font-size: 18px; }
+.ga-steps ol { margin: 0; padding-inline-start: 22px; display: grid; gap: 8px; line-height: 1.5; }
+.ga-help { text-align: center; color: var(--ink-soft); }
+.ga-powered { justify-self: center; margin-top: 4px; }

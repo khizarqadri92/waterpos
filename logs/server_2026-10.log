@@ -1,0 +1,99 @@
+
+==== 2026-10-08 18:43:13 starting on port 8080
+2026-10-08 18:43:14,016 INFO water_pos: Serving frontend from E:\Projects\water_pos\frontend\dist
+INFO:     Started server process [29120]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8080): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+
+==== 2026-10-08 18:45:18 starting on port 8080
+2026-10-08 18:45:19,212 INFO water_pos: Serving frontend from E:\Projects\water_pos\frontend\dist
+INFO:     Started server process [47856]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8080): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+
+==== 2026-10-08 18:49:47 starting on port 8080
+2026-10-08 18:49:48,361 INFO water_pos: Serving frontend from E:\Projects\water_pos\frontend\dist
+INFO:     Started server process [47896]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8080): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+
+==== 2026-10-08 18:53:54 starting on port 8080
+2026-10-08 18:53:55,472 INFO water_pos: Serving frontend from E:\Projects\water_pos\frontend\dist
+INFO:     Started server process [28744]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8080): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+
+==== 2026-10-08 18:56:02 starting on port 8080
+2026-10-08 18:56:02,717 INFO water_pos: Serving frontend from E:\Projects\water_pos\frontend\dist
+INFO:     Started server process [21992]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8080): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+
+==== 2026-10-08 18:56:42 starting on port 8080
+2026-10-08 18:56:42,737 INFO water_pos: Serving frontend from E:\Projects\water_pos\frontend\dist
+INFO:     Started server process [28900]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8080): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+
+==== 2026-10-08 20:16:18 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-08_201618.log
+
+==== 2026-10-09 10:19:05 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-09_101905.log
+
+==== 2026-10-10 08:56:23 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-10_085623.log
+
+==== 2026-10-10 09:12:48 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-10_091248.log
+
+==== 2026-10-10 20:14:38 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-10_201438.log
+
+==== 2026-10-11 15:19:15 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-11_151915.log
+
+==== 2026-10-11 15:55:16 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-11_155516.log
+
+==== 2026-10-11 16:37:26 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-11_163726.log
+
+==== 2026-10-11 17:33:28 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-11_173328.log
+
+==== 2026-10-11 17:47:08 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-11_174708.log
+
+==== 2026-10-11 20:16:38 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-11_201638.log
+
+==== 2026-10-15 00:23:00 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-15_002300.log
+
+==== 2026-10-15 00:25:30 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-15_002530.log
+
+==== 2026-10-15 09:18:24 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-15_091824.log
+
+==== 2026-10-19 15:02:11 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-10-19_150211.log

@@ -1,0 +1,10 @@
+
+==== 2026-12-01 10:17:11 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-12-01_101711.log
+
+==== 2026-12-01 15:21:20 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-12-01_152120.log
+2026-12-01 15:21:22 stopped with exit code 1
+
+==== 2026-12-01 22:39:25 starting on port 8090
+python: E:\Projects\water_pos\backend\.venv\Scripts\python.exe  output: E:\Projects\water_pos\logs\run_2026-12-01_223925.log
